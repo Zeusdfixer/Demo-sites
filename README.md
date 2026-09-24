@@ -1,2 +1,2 @@
-# Demo-sites
-Where all my demo sites are dumped for public view and criticism 
+# Pharma-Find Build
+A comprehensive handson site/app with responsive UI that helps sick patients makes order from in-app registered pharmacies... more info loading...
